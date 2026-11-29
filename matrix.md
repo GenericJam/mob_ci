@@ -20,7 +20,7 @@ there. Layers are described in mob_ci's
 
 ## hex
 
-Latest run 2026-11-29T10:05:32Z. Core versions in this grid: mob 0.9.35 · mob_dev 0.7.33 · mob_new 0.6.23; mob 0.9.34 · mob_dev 0.7.32 · mob_new 0.6.23; mob 0.9.32 · mob_dev 0.7.31 · mob_new 0.6.21; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
+Latest run 2026-11-29T10:14:28Z. Core versions in this grid: mob 0.9.35 · mob_dev 0.7.33 · mob_new 0.6.23; mob 0.9.34 · mob_dev 0.7.32 · mob_new 0.6.23; mob 0.9.32 · mob_dev 0.7.31 · mob_new 0.6.21; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | deploy:android_physical | release:ios |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,9 +52,9 @@ Latest run 2026-11-29T10:05:32Z. Core versions in this grid: mob 0.9.35 · mob_d
 | `singleton:mob_video` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
 | `singleton:mob_vision` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
 | `singleton:mob_wake` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
-| `singleton:mob_whisper` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ✓ pass | · | ✓ pass |
+| `singleton:mob_whisper` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
 
-79 pass, 0 fail, 79 error, 0 skip.
+78 pass, 0 fail, 80 error, 0 skip.
 
 ## master
 
