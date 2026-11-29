@@ -1367,6 +1367,7 @@ which build paths.
 | `mob_photos` | 0.3.0 (git 818c6b6) | 0.9.24 (git 6526769) | 0.7.29 (git df19013) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_photos` | 0.3.0 (git 818c6b6) | 0.9.24 (git 6526769) | 0.7.29 (git 6e245cb) | `static` |
 | `mob_photos` | 0.3.0 (git 818c6b6) | 0.9.24 (git 6526769) | 0.7.29 (git 03b949e) | `static` |
+| `mob_photos` | 0.3.0 | 0.9.35 | 0.7.33 | `deploy:ios_sim`, `release:ios` |
 | `mob_photos` | 0.3.0 | 0.9.34 | 0.7.32 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_photos` | 0.3.0 | 0.9.32 | 0.7.31 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_photos` | 0.3.0 | 0.9.27 | 0.7.31 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
