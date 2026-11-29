@@ -1670,6 +1670,7 @@ which build paths.
 | `mob_screencast` | 0.1.3 (git 450a731) | 0.9.17 (git 5d85492) | 0.7.22 (git 04e5424) | `static`, `deploy:android`, `release:android`, `deploy:ios_sim`, `deploy:ios_device` |
 | `mob_screencast` | 0.1.3 (git 450a731) | 0.9.17 (git 5d85492) | 0.7.21 (git 04feb5b) | `static`, `deploy:android`, `release:android`, `deploy:ios_sim`, `deploy:ios_device` |
 | `mob_screencast` | 0.1.3 (git 450a731) | 0.9.17 (git 5d85492) | 0.7.20 (git 8f8a9be) | `static` |
+| `mob_screencast` | 0.1.3 | 0.9.35 | 0.7.33 | `deploy:ios_sim`, `release:ios` |
 | `mob_screencast` | 0.1.3 | 0.9.34 | 0.7.32 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_screencast` | 0.1.3 | 0.9.32 | 0.7.31 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_screencast` | 0.1.3 | 0.9.27 | 0.7.31 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
