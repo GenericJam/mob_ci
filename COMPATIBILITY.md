@@ -962,6 +962,7 @@ which build paths.
 | `mob_midi` | 0.4.0 (git 3c643cd) | 0.9.32 (git dfc12dc) | 0.7.31 (git 0f67685) | `static`, `deploy:ios_device`, `release:ios` |
 | `mob_midi` | 0.4.0 (git 3c643cd) | 0.9.32 (git 463988b) | 0.7.31 (git 96acaa0) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_midi` | 0.4.0 (git 3c643cd) | 0.9.32 (git 463988b) | 0.7.31 (git 172aeb7) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
+| `mob_midi` | 0.4.0 | 0.9.35 | 0.7.33 | `deploy:ios_sim`, `release:ios` |
 | `mob_midi` | 0.4.0 | 0.9.34 | 0.7.32 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_midi` | 0.4.0 | 0.9.32 | 0.7.31 | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_midi` | 0.3.0 (git e7d276d) | 0.9.32 (git dfc12dc) | 0.7.31 (git 0f67685) | `static` |
