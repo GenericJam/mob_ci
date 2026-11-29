@@ -71,6 +71,17 @@ verified: the newest outcome of each set on each path (`·` never ran).
 
 ### mob 0.9.35 (git ec1e483) · mob_dev 0.7.33 (git fed47b5) · mob_new 0.6.23 (git 0dfb66d)
 
+Row master; newest result 2026-11-29T04:38:09Z.
+
+| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
+| --- | --- | --- | --- | --- | --- | --- |
+| `default` | ✓ pass | · | · | · | · | · |
+| `all` | ✓ pass | · | · | · | · | · |
+
+Plugins: mob_ash 0.1.3 (git 7af64eb), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.1 (git a776d8c), mob_biometric 0.2.0 (git b616090), mob_bluetooth 0.5.0 (git 450418b), mob_camera 0.2.0 (git b19f2c6), mob_deliver 0.4.0 (git b606f7a), mob_location 0.3.0 (git 6a40b03), mob_midi 0.4.0 (git 3c643cd), mob_mishka 0.2.0 (git 0455003), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.2.1 (git a2a6f26), mob_photos 0.3.0 (git 818c6b6), mob_scanner 0.1.8 (git 3ea44c6), mob_scene3d 0.2.1 (git af30008), mob_screencast 0.1.3 (git 450a731), mob_sensors 0.2.0 (git 8eb7edd), mob_sms 0.2.4 (git 97a6fe1), mob_speech 0.1.1 (git baa9756), mob_touch 0.1.2 (git 04d6abf), mob_video 0.1.3 (git 9601e38), mob_vision 0.1.3 (git a91e391), mob_wake 0.1.2 (git 363a194), mob_whisper 0.1.2 (git bc649dd).
+
+### mob 0.9.35 (git ec1e483) · mob_dev 0.7.33 (git fed47b5) · mob_new 0.6.23 (git 0dfb66d)
+
 Row master; newest result 2026-11-29T00:55:06Z.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
@@ -165,17 +176,6 @@ Row master; newest result 2026-11-27T20:13:08Z.
 | --- | --- | --- | --- | --- | --- | --- |
 | `default` | ✓ pass | · | · | · | · | · |
 | `all` | ✓ pass | · | · | · | · | · |
-
-Plugins: mob_ash 0.1.3 (git 7af64eb), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.1 (git a776d8c), mob_biometric 0.2.0 (git b616090), mob_bluetooth 0.5.0 (git 450418b), mob_camera 0.1.15 (git 9a8968b), mob_deliver 0.4.0 (git b606f7a), mob_location 0.2.0 (git 9fc8937), mob_midi 0.4.0 (git 3c643cd), mob_mishka 0.1.6 (git b11c36a), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.2.1 (git a2a6f26), mob_photos 0.3.0 (git 818c6b6), mob_scanner 0.1.8 (git 3ea44c6), mob_scene3d 0.2.1 (git af30008), mob_screencast 0.1.3 (git 450a731), mob_sensors 0.2.0 (git 8eb7edd), mob_sms 0.2.4 (git 97a6fe1), mob_speech 0.1.1 (git baa9756), mob_touch 0.1.2 (git 04d6abf), mob_video 0.1.3 (git 9601e38), mob_vision 0.1.3 (git a91e391), mob_wake 0.1.2 (git 363a194), mob_whisper 0.1.2 (git bc649dd).
-
-### mob 0.9.32 (git 463988b) · mob_dev 0.7.31 (git 96acaa0) · mob_new 0.6.21 (git e59d8dc)
-
-Row master; newest result 2026-11-27T15:31:22Z.
-
-| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
-| --- | --- | --- | --- | --- | --- | --- |
-| `default` | ✓ pass | ! error | ! error | ✓ pass | ✓ pass | ✓ pass |
-| `all` | ✓ pass | · | · | ✓ pass | ✓ pass | ✓ pass |
 
 Plugins: mob_ash 0.1.3 (git 7af64eb), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.1 (git a776d8c), mob_biometric 0.2.0 (git b616090), mob_bluetooth 0.5.0 (git 450418b), mob_camera 0.1.15 (git 9a8968b), mob_deliver 0.4.0 (git b606f7a), mob_location 0.2.0 (git 9fc8937), mob_midi 0.4.0 (git 3c643cd), mob_mishka 0.1.6 (git b11c36a), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.2.1 (git a2a6f26), mob_photos 0.3.0 (git 818c6b6), mob_scanner 0.1.8 (git 3ea44c6), mob_scene3d 0.2.1 (git af30008), mob_screencast 0.1.3 (git 450a731), mob_sensors 0.2.0 (git 8eb7edd), mob_sms 0.2.4 (git 97a6fe1), mob_speech 0.1.1 (git baa9756), mob_touch 0.1.2 (git 04d6abf), mob_video 0.1.3 (git 9601e38), mob_vision 0.1.3 (git a91e391), mob_wake 0.1.2 (git 363a194), mob_whisper 0.1.2 (git bc649dd).
 
@@ -641,6 +641,7 @@ which build paths.
 | `mob_bluetooth` | 0.5.0 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_bluetooth` | 0.5.0 | 0.9.16 | 0.7.18 | `deploy:ios_device` |
 | `mob_bluetooth` | 0.5.0 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_camera` | 0.2.0 (git b19f2c6) | 0.9.35 (git ec1e483) | 0.7.33 (git fed47b5) | `static` |
 | `mob_camera` | 0.1.15 (git 9a8968b) | 0.9.35 (git ec1e483) | 0.7.33 (git fed47b5) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_camera` | 0.1.15 (git 9a8968b) | 0.9.34 (git 0cc830b) | 0.7.32 (git 77e329f) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_camera` | 0.1.15 (git 9a8968b) | 0.9.33 (git 58bc51e) | 0.7.32 (git 77e329f) | `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
