@@ -2,7 +2,7 @@
 
 ## Lane health
 
-- **Android lane (redroid farm, NUC)**: down since 2026-11-29 05:01Z, ran none of its 36 cells in the master nightly (job 246)
+- **Android lane (redroid farm, NUC)**: up
 - **iOS lane (Mac mini)**: up
 
 The latest result of every cell mob_ci has run, per version row: one
@@ -20,12 +20,12 @@ there. Layers are described in mob_ci's
 
 ## hex
 
-Latest run 2026-11-29T13:51:41Z. Core versions in this grid: mob 0.9.35 · mob_dev 0.7.33 · mob_new 0.6.23; mob 0.9.32 · mob_dev 0.7.31 · mob_new 0.6.21; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
+Latest run 2026-11-30T05:13:38Z. Core versions in this grid: mob 0.9.35 · mob_dev 0.7.33 · mob_new 0.6.23; mob 0.9.32 · mob_dev 0.7.31 · mob_new 0.6.21; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | deploy:android_physical | release:ios |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `blank` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ✓ pass | · | ✓ pass |
-| `default` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ✓ pass | ✓ pass | ✓ pass |
+| `default` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
 | `all` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | ✓ pass | ✓ pass |
 | `demo` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
 | `selftest_pilots` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
@@ -54,7 +54,7 @@ Latest run 2026-11-29T13:51:41Z. Core versions in this grid: mob 0.9.35 · mob_d
 | `singleton:mob_wake` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
 | `singleton:mob_whisper` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ✓ pass | ! error @ `error:worker` | · | ✓ pass |
 
-75 pass, 0 fail, 83 error, 0 skip.
+74 pass, 0 fail, 84 error, 0 skip.
 
 ## master
 
