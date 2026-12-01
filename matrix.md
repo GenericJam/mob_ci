@@ -2,7 +2,7 @@
 
 ## Lane health
 
-- **Android lane (redroid farm, NUC)**: down since 2026-12-01 05:00Z, ran none of its 37 cells in the master nightly (job 252)
+- **Android lane (redroid farm, NUC)**: up
 - **iOS lane (Mac mini)**: up
 
 The latest result of every cell mob_ci has run, per version row: one
