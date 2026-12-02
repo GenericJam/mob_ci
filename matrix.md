@@ -2,7 +2,7 @@
 
 ## Lane health
 
-- **Android lane (redroid farm, NUC)**: down since 2026-12-01 05:00Z, ran none of its 37 cells in the master nightly (job 252)
+- **Android lane (redroid farm, NUC)**: up
 - **iOS lane (Mac mini)**: up
 
 The latest result of every cell mob_ci has run, per version row: one
@@ -58,7 +58,7 @@ Latest run 2026-12-01T13:47:01Z. Core versions in this grid: mob 0.9.36 · mob_d
 
 ## master
 
-Latest run 2026-12-02T01:21:41Z. Core versions in this grid: mob 0.9.37 (git 79cad63) · mob_dev 0.7.34 (git 1229192) · mob_new 0.6.24 (git d7e2051); mob 0.9.36 (git 66df215) · mob_dev 0.7.34 (git de0c8f9) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.35 (git ec1e483) · mob_dev 0.7.33 (git fed47b5) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.32 (git 463988b) · mob_dev 0.7.31 (git 172aeb7) · mob_new 0.6.21 (git f009a1e); mob 0.9.32 (git dfc12dc) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.21 (git afb9c1c); mob 0.9.31 (git 113c5b5) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.20 (git 8515707); mob 0.9.24 (git 6526769) · mob_dev 0.7.29 (git f179e66) · mob_new 0.6.15 (git f9a20ba); mob 0.9.24 (git 6526769) · mob_dev 0.7.29 (git f179e66) · mob_new 0.6.14 (git b0de51f); mob 0.9.19 (git c3cabf4) · mob_dev 0.7.26 (git 36045e7) · mob_new 0.6.11 (git ba277b1); mob 0.9.17 (git 5d85492) · mob_dev 0.7.23 (git 6efa92b) · mob_new 0.6.9 (git d03e4a3); mob 0.9.17 (git 5d85492) · mob_dev 0.7.23 (git 8091656) · mob_new 0.6.9 (git d03e4a3); mob 0.9.17 (git 5d85492) · mob_dev 0.7.21 (git 04feb5b) · mob_new 0.6.8 (git 1dc6ac2); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
+Latest run 2026-12-02T03:22:48Z. Core versions in this grid: mob 0.9.37 (git 79cad63) · mob_dev 0.7.35 (git a82a8cb) · mob_new 0.6.24 (git d7e2051); mob 0.9.37 (git 79cad63) · mob_dev 0.7.34 (git 1229192) · mob_new 0.6.24 (git d7e2051); mob 0.9.36 (git 66df215) · mob_dev 0.7.34 (git de0c8f9) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.35 (git ec1e483) · mob_dev 0.7.33 (git fed47b5) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.32 (git 463988b) · mob_dev 0.7.31 (git 172aeb7) · mob_new 0.6.21 (git f009a1e); mob 0.9.32 (git dfc12dc) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.21 (git afb9c1c); mob 0.9.31 (git 113c5b5) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.20 (git 8515707); mob 0.9.24 (git 6526769) · mob_dev 0.7.29 (git f179e66) · mob_new 0.6.15 (git f9a20ba); mob 0.9.24 (git 6526769) · mob_dev 0.7.29 (git f179e66) · mob_new 0.6.14 (git b0de51f); mob 0.9.19 (git c3cabf4) · mob_dev 0.7.26 (git 36045e7) · mob_new 0.6.11 (git ba277b1); mob 0.9.17 (git 5d85492) · mob_dev 0.7.23 (git 6efa92b) · mob_new 0.6.9 (git d03e4a3); mob 0.9.17 (git 5d85492) · mob_dev 0.7.23 (git 8091656) · mob_new 0.6.9 (git d03e4a3); mob 0.9.17 (git 5d85492) · mob_dev 0.7.21 (git 04feb5b) · mob_new 0.6.8 (git 1dc6ac2); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
