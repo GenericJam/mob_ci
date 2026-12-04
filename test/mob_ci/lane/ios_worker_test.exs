@@ -221,7 +221,7 @@ defmodule MobCi.Lane.Ios.WorkerTest do
       ]}}
       """
 
-      assert Worker.parse_physical(json) == [
+      assert Worker.parse_physical(json, ["00008110-X", "OTHER"]) == [
                # An idle wired iPhone's tunnel is "disconnected" until used: still attached.
                %{
                  "udid" => "00008110-X",
@@ -233,6 +233,22 @@ defmodule MobCi.Lane.Ios.WorkerTest do
                },
                %{"udid" => "OTHER", "name" => "iPad", "model" => "iPad17,4", "runtime" => "27.0", "os" => "iOS 27.0", "attached" => false}
              ]
+    end
+
+    # MOB-506: devicectl lists a paired iPhone it reaches over the network, but
+    # mob.deploy finds one only through usbmuxd; off the cable it is absent.
+    test "an iPhone usbmuxd doesn't list on USB is not attached, whatever devicectl says" do
+      json = ~S"""
+      {"result": {"devices": [
+        {"hardwareProperties": {"reality": "physical", "udid": "00008110-X"},
+         "deviceProperties": {"name": "Kevin's iPhone", "osVersionNumber": "27.2.1"},
+         "connectionProperties": {"tunnelState": "disconnected"}}
+      ]}}
+      """
+
+      assert [%{"udid" => "00008110-X", "attached" => false}] = Worker.parse_physical(json, [])
+      assert Worker.parse_usb_udids("00008110-X\n00008030-Y\n") == ["00008110-X", "00008030-Y"]
+      assert Worker.parse_usb_udids("") == []
     end
 
     test "a command tail cut inside a multibyte character is still valid UTF-8 (it goes into the result JSON)" do

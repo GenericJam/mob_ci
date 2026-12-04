@@ -12,7 +12,7 @@ defmodule MobCi.Lane.Ios.Worker do
       generate   MobCi.Host.generate(platform: :ios | :android)  mob_new | elixir
       doctor     mix mob.doctor in the host                      doctor
       device     simulators: booted, iOS >= the spec's min_runtime,  boot (sim) | skip: device_absent
-                 newest runtime first; the iPhone: attached;
+                 newest runtime first; the iPhone: in devicectl and on USB (`idevice_id -l`);
                  Android phones: `adb devices -l` over USB, newest
                  Android first (or the spec's serial)
       lease      agent-lease acquire, first free candidate wins  boot (sim) | skip: device_absent
@@ -144,11 +144,17 @@ defmodule MobCi.Lane.Ios.Worker do
   @doc """
   The physical devices in `xcrun devicectl list devices --json-output` output,
   as `%{"udid", "name", "model", "runtime", "os", "attached"}` (model: the
-  marketing name, e.g. "iPhone SE (3rd generation)"; attached: the tunnel is
-  up).
+  marketing name, e.g. "iPhone SE (3rd generation)").
+
+  attached: the phone is on this Mac's USB, in `usb` (the UDIDs
+  `idevice_id -l` lists), and CoreDevice can reach it. `mix mob.deploy`
+  finds a physical iPhone through usbmuxd (`ideviceinfo`), while devicectl
+  also lists a paired phone it reaches over the network, so a phone off the
+  cable is not attached: its cell skips `device_absent` rather than failing
+  `build:deploy:ios_device` with "No connected device matched" (MOB-506).
   """
-  @spec parse_physical(String.t()) :: [map()]
-  def parse_physical(json) do
+  @spec parse_physical(String.t(), [String.t()]) :: [map()]
+  def parse_physical(json, usb) do
     for %{"hardwareProperties" => %{"reality" => "physical"} = hw} = d <-
           get_in(JSON.decode!(json), ["result", "devices"]) || [] do
       runtime = get_in(d, ["deviceProperties", "osVersionNumber"])
@@ -161,10 +167,15 @@ defmodule MobCi.Lane.Ios.Worker do
         "os" => runtime && "iOS #{runtime}",
         # CoreDevice opens tunnels on demand: an idle wired iPhone reports
         # "disconnected"; only "unavailable" (or no state) means unreachable.
-        "attached" => get_in(d, ["connectionProperties", "tunnelState"]) not in [nil, "unavailable"]
+        "attached" =>
+          hw["udid"] in usb and get_in(d, ["connectionProperties", "tunnelState"]) not in [nil, "unavailable"]
       }
     end
   end
+
+  @doc "The UDIDs in `idevice_id -l` output: the iOS devices usbmuxd sees on USB."
+  @spec parse_usb_udids(String.t()) :: [String.t()]
+  def parse_usb_udids(out), do: out |> String.split("\n") |> Enum.map(&String.trim/1) |> Enum.reject(&(&1 == ""))
 
   @doc """
   The physical Android phones in `adb devices -l` output: serials in state
@@ -840,7 +851,8 @@ defmodule MobCi.Lane.Ios.Worker do
 
         try do
           {_, 0} = System.cmd("xcrun", ["devicectl", "list", "devices", "--json-output", out], stderr_to_stdout: true)
-          parse_physical(File.read!(out))
+          {usb, 0} = System.cmd("idevice_id", ["-l"])
+          parse_physical(File.read!(out), parse_usb_udids(usb))
         after
           File.rm(out)
         end
