@@ -3,7 +3,7 @@
 ## Lane health
 
 - **Android lane (redroid farm, NUC)**: up
-- **iOS lane (Mac mini)**: down since 2026-12-02 05:00Z, `error:ssh` on deploy:ios_sim, deploy:ios_device, release:ios; ran none of its 39 cells in the master nightly (job 260)
+- **iOS lane (Mac mini)**: down since 2026-12-05 03:58Z, `error:ssh` on deploy:ios_sim, deploy:ios_device, release:ios
 
 The latest result of every cell mob_ci has run, per version row: one
 line per plugin set, one column per build path. Generated from the
@@ -20,45 +20,45 @@ there. Layers are described in mob_ci's
 
 ## hex
 
-Latest run 2026-12-02T06:43:36Z. Core versions in this grid: mob 0.9.37 · mob_dev 0.7.35 · mob_new 0.6.24; mob 0.9.36 · mob_dev 0.7.34 · mob_new 0.6.23; mob 0.9.35 · mob_dev 0.7.33 · mob_new 0.6.23; mob 0.9.32 · mob_dev 0.7.31 · mob_new 0.6.21; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
+Latest run 2026-12-05T04:19:33Z. Core versions in this grid: mob 0.9.41 · mob_dev 0.7.40 · mob_new 0.6.27; mob 0.9.36 · mob_dev 0.7.34 · mob_new 0.6.23; mob 0.9.32 · mob_dev 0.7.31 · mob_new 0.6.21; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | deploy:android_physical | release:ios |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `blank` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | · | ✓ pass |
-| `default` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | ✓ pass | ✓ pass |
-| `all` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
-| `demo` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `selftest_pilots` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_ash` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_audio_capture` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | · | ✓ pass |
-| `singleton:mob_background` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | · | ✓ pass |
-| `singleton:mob_biometric` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | ✓ pass | ✓ pass |
-| `singleton:mob_bluetooth` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | ✓ pass | ✓ pass |
-| `singleton:mob_camera` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | ✓ pass | ✓ pass |
-| `singleton:mob_deliver` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | · | ✓ pass |
-| `singleton:mob_location` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `build:deploy:ios_device` | · | ✓ pass |
-| `singleton:mob_midi` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
-| `singleton:mob_mishka` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_nfc` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
-| `singleton:mob_notify` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_photos` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
-| `singleton:mob_scanner` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
-| `singleton:mob_scene3d` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_screencast` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_sensors` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
-| `singleton:mob_sms` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_speech` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass | ✓ pass |
-| `singleton:mob_touch` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_video` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_vision` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_wake` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
-| `singleton:mob_whisper` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | · | ✓ pass |
+| `blank` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `default` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `all` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `demo` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `selftest_pilots` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_ash` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_audio_capture` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_background` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_biometric` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_bluetooth` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_camera` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_deliver` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_location` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_midi` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_mishka` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_nfc` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_notify` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_photos` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_scanner` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_scene3d` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_screencast` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_sensors` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_sms` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_speech` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_touch` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_video` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_vision` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_wake` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
+| `singleton:mob_whisper` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
 
-62 pass, 0 fail, 96 error, 0 skip.
+13 pass, 0 fail, 145 error, 0 skip.
 
 ## master
 
-Latest run 2026-12-05T04:12:54Z. Core versions in this grid: mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.27 (git cd29990); mob 0.9.41 (git 39c74e9) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 7a6fec3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git a4f0f8f); mob 0.9.36 (git 66df215) · mob_dev 0.7.34 (git de0c8f9) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.32 (git dfc12dc) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.21 (git afb9c1c); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
+Latest run 2026-12-05T04:21:06Z. Core versions in this grid: mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.27 (git cd29990); mob 0.9.41 (git 39c74e9) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 7a6fec3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git a4f0f8f); mob 0.9.36 (git 66df215) · mob_dev 0.7.34 (git de0c8f9) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.32 (git dfc12dc) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.21 (git afb9c1c); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -77,12 +77,12 @@ Latest run 2026-12-05T04:12:54Z. Core versions in this grid: mob 0.9.41 (git 39c
 | `pairwise:8` | · | ! error @ `build:deploy:android` | · | ! error @ `boot` | · | · |
 | `pairwise:9` | · | ! error @ `build:deploy:android` | · | ! error @ `boot` | · | · |
 | `selftest_pilots` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
-| `singleton:mob_ash` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
-| `singleton:mob_audio_capture` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
+| `singleton:mob_ash` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
+| `singleton:mob_audio_capture` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
 | `singleton:mob_background` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
-| `singleton:mob_biometric` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | – skip | ✓ pass |
-| `singleton:mob_bluetooth` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | – skip | ✓ pass |
-| `singleton:mob_camera` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `error:ssh` | ✓ pass |
+| `singleton:mob_biometric` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
+| `singleton:mob_bluetooth` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
+| `singleton:mob_camera` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
 | `singleton:mob_deliver` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
 | `singleton:mob_location` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
 | `singleton:mob_midi` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
@@ -102,7 +102,7 @@ Latest run 2026-12-05T04:12:54Z. Core versions in this grid: mob 0.9.41 (git 39c
 | `singleton:mob_wake` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
 | `singleton:mob_whisper` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
 
-44 pass, 0 fail, 146 error, 2 skip.
+37 pass, 0 fail, 155 error, 0 skip.
 
 ## rc:mob_dev@134a88e3a3fc3dc92e81a2d8f292ad0dc936262f
 
