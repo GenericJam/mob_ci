@@ -496,7 +496,10 @@ the kind of thing that previously only surfaced when a user (or an agent) hit it
      devicectl, which still listed the phone as attached (a paired phone it
      reaches over the network is listed too), and the teardown's devicectl
      uninstall still worked. The worker now also requires the phone in
-     `idevice_id -l` (USB): a phone off the cable is `skip: device_absent`,
-     as the README says, and no longer a build failure. Why usbmuxd lost the
-     phone that night isn't recorded: the Mac's unified log no longer has
-     it. By 2026-12-04 the phone was on USB again.
+     `idevice_id -l` (USB). A phone that is only in devicectl's list is
+     `skip: device_absent: <udid> is not on usbmuxd's USB list (devicectl
+     still lists it)`, as the README says, not a build failure. A repeat of
+     that night will show up under that reason, separate from a phone that is
+     simply unplugged. Why usbmuxd lost the phone that night isn't recorded:
+     the Mac's unified log no longer has it. By 2026-12-04 the phone was on
+     USB again.

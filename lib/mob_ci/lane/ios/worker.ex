@@ -143,15 +143,15 @@ defmodule MobCi.Lane.Ios.Worker do
 
   @doc """
   The physical devices in `xcrun devicectl list devices --json-output` output,
-  as `%{"udid", "name", "model", "runtime", "os", "attached"}` (model: the
-  marketing name, e.g. "iPhone SE (3rd generation)").
+  as `%{"udid", "name", "model", "runtime", "os", "attached", "usb"}` (model:
+  the marketing name, e.g. "iPhone SE (3rd generation)"; attached: CoreDevice
+  can reach it; usb: it is in `usb`, the UDIDs `idevice_id -l` lists).
 
-  attached: the phone is on this Mac's USB, in `usb` (the UDIDs
-  `idevice_id -l` lists), and CoreDevice can reach it. `mix mob.deploy`
-  finds a physical iPhone through usbmuxd (`ideviceinfo`), while devicectl
-  also lists a paired phone it reaches over the network, so a phone off the
-  cable is not attached: its cell skips `device_absent` rather than failing
-  `build:deploy:ios_device` with "No connected device matched" (MOB-506).
+  The `device` step needs both. `mix mob.deploy` finds a physical iPhone
+  through usbmuxd (`ideviceinfo`), while devicectl also lists a paired phone
+  usbmuxd doesn't see on USB, so such a phone's cell skips `device_absent`
+  rather than failing `build:deploy:ios_device` with "No connected device
+  matched" (MOB-506).
   """
   @spec parse_physical(String.t(), [String.t()]) :: [map()]
   def parse_physical(json, usb) do
@@ -167,8 +167,8 @@ defmodule MobCi.Lane.Ios.Worker do
         "os" => runtime && "iOS #{runtime}",
         # CoreDevice opens tunnels on demand: an idle wired iPhone reports
         # "disconnected"; only "unavailable" (or no state) means unreachable.
-        "attached" =>
-          hw["udid"] in usb and get_in(d, ["connectionProperties", "tunnelState"]) not in [nil, "unavailable"]
+        "attached" => get_in(d, ["connectionProperties", "tunnelState"]) not in [nil, "unavailable"],
+        "usb" => hw["udid"] in usb
       }
     end
   end
@@ -588,8 +588,11 @@ defmodule MobCi.Lane.Ios.Worker do
 
   defp step(:device, %{spec: %{path: "deploy:ios_device", udid: udid}} = state, deps) do
     case Enum.find(deps.physical_devices.(), &(&1["udid"] == udid)) do
-      %{"attached" => true} = device ->
+      %{"attached" => true, "usb" => true} = device ->
         {:ok, %{state | candidates: [device]}, device_label(device)}
+
+      %{"attached" => true} ->
+        {:skip, "device_absent: #{udid} is not on usbmuxd's USB list (devicectl still lists it)"}
 
       _ ->
         {:skip, "device_absent: #{udid} is not attached"}
@@ -851,8 +854,13 @@ defmodule MobCi.Lane.Ios.Worker do
 
         try do
           {_, 0} = System.cmd("xcrun", ["devicectl", "list", "devices", "--json-output", out], stderr_to_stdout: true)
-          {usb, 0} = System.cmd("idevice_id", ["-l"])
-          parse_physical(File.read!(out), parse_usb_udids(usb))
+          usb =
+            case System.cmd("idevice_id", ["-l"], stderr_to_stdout: true) do
+              {ids, 0} -> parse_usb_udids(ids)
+              {err, code} -> raise "idevice_id -l exited #{code}: #{String.trim(err)}"
+            end
+
+          parse_physical(File.read!(out), usb)
         after
           File.rm(out)
         end
