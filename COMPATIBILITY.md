@@ -69,6 +69,17 @@ Plugins: mob_ash 0.1.3, mob_audio_capture 0.2.0, mob_background 0.2.0, mob_biome
 The 10 newest tuples that ran `default` or `all` but are not
 verified: the newest outcome of each set on each path (`·` never ran).
 
+### mob 0.9.41 · mob_dev 0.7.40 · mob_new 0.6.28
+
+Row hex; newest result 2026-12-05T05:00:20Z.
+
+| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
+| --- | --- | --- | --- | --- | --- | --- |
+| `default` | · | · | · | ! error | ! error | ! error |
+| `all` | · | · | · | · | · | · |
+
+Plugins: mob_biometric 0.2.0, mob_camera 0.2.0, mob_location 0.3.0, mob_mishka 0.2.0.
+
 ### mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.28 (git 79ef21d)
 
 Row master; newest result 2026-12-05T04:37:56Z.
@@ -160,17 +171,6 @@ Plugins: mob_biometric 0.2.0, mob_camera 0.2.0, mob_location 0.3.0, mob_mishka 0
 ### mob 0.9.37 (git 79cad63) · mob_dev 0.7.35 (git a82a8cb) · mob_new 0.6.24 (git d7e2051)
 
 Row master; newest result 2026-12-02T03:57:29Z.
-
-| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
-| --- | --- | --- | --- | --- | --- | --- |
-| `default` | ✓ pass | ! error | ! error | ! error | ✓ pass | ✓ pass |
-| `all` | ✓ pass | ! error | ! error | ! error | ✓ pass | ✓ pass |
-
-Plugins: mob_ash 0.1.3 (git 7af64eb), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.1 (git a776d8c), mob_biometric 0.2.0 (git b616090), mob_bluetooth 0.5.0 (git 450418b), mob_camera 0.2.0 (git b19f2c6), mob_deliver 0.4.0 (git b606f7a), mob_location 0.3.0 (git 6a40b03), mob_midi 0.4.0 (git 3c643cd), mob_mishka 0.2.0 (git 96e91fd), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.2.1 (git a2a6f26), mob_photos 0.3.0 (git 818c6b6), mob_scanner 0.1.8 (git 3ea44c6), mob_scene3d 0.2.1 (git af30008), mob_screencast 0.1.3 (git 450a731), mob_sensors 0.2.0 (git 8eb7edd), mob_sms 0.2.4 (git 97a6fe1), mob_speech 0.1.1 (git baa9756), mob_touch 0.1.2 (git 04d6abf), mob_video 0.1.3 (git 9601e38), mob_vision 0.1.3 (git a91e391), mob_wake 0.1.2 (git 363a194), mob_whisper 0.1.2 (git bc649dd).
-
-### mob 0.9.37 (git 79cad63) · mob_dev 0.7.34 (git 1229192) · mob_new 0.6.24 (git d7e2051)
-
-Row master; newest result 2026-12-02T01:21:41Z.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
