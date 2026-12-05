@@ -469,3 +469,37 @@ the kind of thing that previously only surfaced when a user (or an agent) hit it
   layers are infrastructure (`Store.infra?/1`): never a regression or a
   baseline.
 - **Not fixed here:** the Mac mini's disk. The alert says what to clear.
+
+## F17 — the iPhone lane after iOS 27: no per-install permission, two intermittent faults
+
+- **Issue:** [MOB-506](https://linear.app/mobframework/issue/MOB-506);
+  GenericJam/mob_dev#200.
+- **Reported:** 2026-10-24, every `deploy:ios_device` cell failing at `boot`
+  after the iPhone SE moved to iOS 27.0.1. The suspects were a Local Network
+  permission prompt on each fresh install, or a change to USB networking.
+- **Neither one:** from 2026-10-25 the path passed again with no change to
+  mob_dev's USB path. The October cluster overlapped the full Mac disk
+  (F16's `error:disk`, then the 56 GB devicectl install cache cleared by #24).
+  From 2026-11-24 to 2026-12-02 the Mac worker logs have 283 passes in 294
+  cells on iOS 27.2.1. Each of those cells installed `com.genericjam.mobci`
+  fresh and uninstalled it afterwards. A cell run by hand on 2026-12-04 also
+  passed: `blank` × `master`, node `…@10.0.0.120`.
+- **What is left:**
+  1. `boot`, `device usb ip: no USB link-local IP` (2026-11-24 and 11-30,
+     about one nightly cell each). mob_dev looked the phone's `.local` name
+     up once; an answer without the 169.254 address failed the connect, even
+     though the cells before and after it passed. mob_dev#200 repeats the
+     lookup until it has that address, for up to 10 s.
+  2. `build:deploy:ios_device`, `No connected device matched "<udid>"`
+     (9 cells, 2026-12-02 05:48–06:46Z). `mix mob.deploy` finds the phone
+     through usbmuxd (`ideviceinfo`). The worker's device step used only
+     devicectl, which still listed the phone as attached (a paired phone it
+     reaches over the network is listed too), and the teardown's devicectl
+     uninstall still worked. The worker now also requires the phone in
+     `idevice_id -l` (USB). A phone that is only in devicectl's list is
+     `skip: device_absent: <udid> is not on usbmuxd's USB list (devicectl
+     still lists it)`, as the README says, not a build failure. A repeat of
+     that night will show up under that reason, separate from a phone that is
+     simply unplugged. Why usbmuxd lost the phone that night isn't recorded:
+     the Mac's unified log no longer has it. By 2026-12-04 the phone was on
+     USB again.

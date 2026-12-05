@@ -45,7 +45,7 @@ defmodule MobCi.Lane.Ios.WorkerTest do
       end,
       simulators: fn -> [%{"udid" => "UDID-1", "name" => "iPhone 17", "runtime" => "27.0"}] end,
       physical_devices: fn ->
-        [%{"udid" => "UDID-1", "name" => "Kevin's iPhone", "runtime" => "26.5.2", "attached" => true}]
+        [%{"udid" => "UDID-1", "name" => "Kevin's iPhone", "runtime" => "26.5.2", "attached" => true, "usb" => true}]
       end,
       lease: fn argv ->
         send(me, {:lease, argv})
@@ -221,7 +221,7 @@ defmodule MobCi.Lane.Ios.WorkerTest do
       ]}}
       """
 
-      assert Worker.parse_physical(json) == [
+      assert Worker.parse_physical(json, ["00008110-X"]) == [
                # An idle wired iPhone's tunnel is "disconnected" until used: still attached.
                %{
                  "udid" => "00008110-X",
@@ -229,10 +229,22 @@ defmodule MobCi.Lane.Ios.WorkerTest do
                  "model" => "iPhone SE (3rd generation)",
                  "runtime" => "26.5.2",
                  "os" => "iOS 26.5.2",
-                 "attached" => true
+                 "attached" => true,
+                 "usb" => true
                },
-               %{"udid" => "OTHER", "name" => "iPad", "model" => "iPad17,4", "runtime" => "27.0", "os" => "iOS 27.0", "attached" => false}
+               %{
+                 "udid" => "OTHER",
+                 "name" => "iPad",
+                 "model" => "iPad17,4",
+                 "runtime" => "27.0",
+                 "os" => "iOS 27.0",
+                 "attached" => false,
+                 "usb" => false
+               }
              ]
+
+      assert Worker.parse_usb_udids("00008110-X\n00008030-Y\n") == ["00008110-X", "00008030-Y"]
+      assert Worker.parse_usb_udids("") == []
     end
 
     test "a command tail cut inside a multibyte character is still valid UTF-8 (it goes into the result JSON)" do
@@ -415,6 +427,19 @@ defmodule MobCi.Lane.Ios.WorkerTest do
 
       assert r["outcome"] == "skip"
       assert r["reason"] =~ "device_absent"
+      refute_received {:lease, _}
+      refute_received {:uninstall, _, _}
+    end
+
+    # MOB-506: devicectl lists a paired iPhone usbmuxd doesn't see on USB, but
+    # mob.deploy finds one only through usbmuxd; the skip names which it was.
+    test "an iPhone devicectl lists but usbmuxd doesn't is a skip that says so", %{tmp_dir: root} do
+      phone = %{"udid" => "UDID-1", "name" => "Kevin's iPhone", "runtime" => "27.2.1", "attached" => true, "usb" => false}
+      r = run(spec("deploy:ios_device"), root, deps(%{physical_devices: fn -> [phone] end}))
+
+      assert {r["outcome"], r["reason"]} ==
+               {"skip", "device_absent: UDID-1 is not on usbmuxd's USB list (devicectl still lists it)"}
+
       refute_received {:lease, _}
       refute_received {:uninstall, _, _}
     end
