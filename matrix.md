@@ -3,7 +3,7 @@
 ## Lane health
 
 - **Android lane (redroid farm, NUC)**: up
-- **iOS lane (Mac mini)**: down since 2026-12-05 03:45Z, `error:ssh` on deploy:ios_sim, deploy:ios_device, release:ios
+- **iOS lane (Mac mini)**: up
 
 The latest result of every cell mob_ci has run, per version row: one
 line per plugin set, one column per build path. Generated from the
@@ -58,7 +58,7 @@ Latest run 2026-12-02T06:43:36Z. Core versions in this grid: mob 0.9.37 · mob_d
 
 ## master
 
-Latest run 2026-12-05T03:49:59Z. Core versions in this grid: mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 7a6fec3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git a4f0f8f); mob 0.9.36 (git 66df215) · mob_dev 0.7.34 (git de0c8f9) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.32 (git dfc12dc) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.21 (git afb9c1c); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
+Latest run 2026-12-05T04:04:14Z. Core versions in this grid: mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.27 (git cd29990); mob 0.9.41 (git 39c74e9) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 7a6fec3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git a4f0f8f); mob 0.9.36 (git 66df215) · mob_dev 0.7.34 (git de0c8f9) · mob_new 0.6.23 (git 0dfb66d); mob 0.9.32 (git dfc12dc) · mob_dev 0.7.31 (git 0f67685) · mob_new 0.6.21 (git afb9c1c); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ Latest run 2026-12-05T03:49:59Z. Core versions in this grid: mob 0.9.40 (git a84
 | `singleton:mob_nfc` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
 | `singleton:mob_notify` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
 | `singleton:mob_photos` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ! error @ `error:ssh` |
-| `singleton:mob_scanner` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
+| `singleton:mob_scanner` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ! error @ `error:worker` | ✓ pass |
 | `singleton:mob_scene3d` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
 | `singleton:mob_screencast` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
 | `singleton:mob_sensors` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
@@ -102,7 +102,7 @@ Latest run 2026-12-05T03:49:59Z. Core versions in this grid: mob 0.9.40 (git a84
 | `singleton:mob_wake` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
 | `singleton:mob_whisper` | ✓ pass | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `boot` | ✓ pass | ✓ pass |
 
-67 pass, 2 fail, 120 error, 3 skip.
+66 pass, 2 fail, 121 error, 3 skip.
 
 ## rc:mob_dev@134a88e3a3fc3dc92e81a2d8f292ad0dc936262f
 
