@@ -20,7 +20,7 @@ there. Layers are described in mob_ci's
 
 ## hex
 
-Latest run 2026-12-10T04:22:01Z. Core versions in this grid: mob 0.9.41 · mob_dev 0.7.40 · mob_new 0.6.28; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
+Latest run 2026-12-11T04:05:07Z. Core versions in this grid: mob 0.9.41 · mob_dev 0.7.40 · mob_new 0.6.28; mob 0.9.17 · mob_dev 0.7.23 · mob_new 0.6.9; mob 0.9.17 · mob_dev 0.7.21 · mob_new 0.6.8; mob 0.9.17 · mob_dev 0.7.20 · mob_new 0.6.8.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | deploy:android_physical | release:ios |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Latest run 2026-12-10T04:22:01Z. Core versions in this grid: mob 0.9.41 · mob_d
 | `singleton:mob_ash` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
 | `singleton:mob_audio_capture` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
 | `singleton:mob_background` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
-| `singleton:mob_biometric` | · | ! error @ `build:deploy:android` | ! error @ `boot` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
+| `singleton:mob_biometric` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
 | `singleton:mob_bluetooth` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
 | `singleton:mob_camera` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | ✓ pass | ! error @ `error:ssh` |
 | `singleton:mob_deliver` | · | ! error @ `build:deploy:android` | ! error @ `build:release:android` | ! error @ `error:ssh` | ! error @ `error:ssh` | · | ! error @ `error:ssh` |
@@ -58,7 +58,7 @@ Latest run 2026-12-10T04:22:01Z. Core versions in this grid: mob 0.9.41 · mob_d
 
 ## master
 
-Latest run 2026-12-10T04:47:32Z. Core versions in this grid: mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.28 (git 79ef21d); mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 7a6fec3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git a4f0f8f); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
+Latest run 2026-12-11T04:05:22Z. Core versions in this grid: mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.28 (git 79ef21d); mob 0.9.41 (git 39c74e9) · mob_dev 0.7.40 (git 5bb0cd3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 7a6fec3) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git cd29990); mob 0.9.40 (git dd68435) · mob_dev 0.7.39 (git 20c3192) · mob_new 0.6.27 (git a4f0f8f); mob 0.9.15 (git 19ca6e1) · mob_dev 0.7.17 (git 4e63c0d) · mob_new 0.6.7 (git 213ed49).
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
