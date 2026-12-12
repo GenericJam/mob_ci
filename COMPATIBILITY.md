@@ -69,6 +69,17 @@ Plugins: mob_ash 0.1.3, mob_audio_capture 0.2.0, mob_background 0.2.0, mob_biome
 The 10 newest tuples that ran `default` or `all` but are not
 verified: the newest outcome of each set on each path (`·` never ran).
 
+### mob 0.9.41 (git 1054ee6) · mob_dev 0.7.41 (git f97422d) · mob_new 0.6.28 (git 1912674)
+
+Row master; newest result 2026-12-12T06:29:01Z.
+
+| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
+| --- | --- | --- | --- | --- | --- | --- |
+| `default` | ✓ pass | · | · | · | · | · |
+| `all` | ✓ pass | · | · | · | · | · |
+
+Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.2 (git dc775d7), mob_biometric 0.2.0 (git 4b790fa), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.0 (git 8ae061e), mob_deliver 0.4.1 (git d1c6fc1), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.1 (git 56624b1), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.1 (git 2ed63d5), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.2 (git 17813bd), mob_whisper 0.1.2 (git f29f330).
+
 ### mob 0.9.41 (git 1054ee6) · mob_dev 0.7.40 (git 51af899) · mob_new 0.6.28 (git 1912674)
 
 Row master; newest result 2026-12-12T06:03:00Z.
@@ -168,17 +179,6 @@ Row master; newest result 2026-12-05T04:12:42Z.
 
 Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.2 (git dc775d7), mob_biometric 0.2.0 (git 4b790fa), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.0 (git 8ae061e), mob_deliver 0.4.1 (git d1c6fc1), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.0 (git b31b078), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.1 (git 2ed63d5), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.2 (git 17813bd), mob_whisper 0.1.2 (git f29f330).
 
-### mob 0.9.40 (git a845dd6) · mob_dev 0.7.39 (git 2f79258) · mob_new 0.6.27 (git cd29990)
-
-Row master; newest result 2026-12-05T03:26:02Z.
-
-| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
-| --- | --- | --- | --- | --- | --- | --- |
-| `default` | ✓ pass | ! error | ! error | ! error | ✓ pass | ✓ pass |
-| `all` | ✓ pass | · | · | · | · | · |
-
-Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.1 (git f13dcc2), mob_biometric 0.2.0 (git 4b790fa), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.0 (git 8ae061e), mob_deliver 0.4.1 (git d1c6fc1), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.0 (git b31b078), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.1 (git 2ed63d5), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.2 (git 17813bd), mob_whisper 0.1.2 (git f29f330).
-
 ## Plugins
 
 Which plugin versions have passed (a `singleton:<plugin>`, `default` or
@@ -272,6 +272,7 @@ which build paths.
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -298,6 +299,7 @@ which build paths.
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -405,6 +407,7 @@ which build paths.
 | `mob_background` | 0.3.2 (git dc775d7) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_background` | 0.3.2 (git dc775d7) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_background` | 0.3.2 (git dc775d7) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_background` | 0.3.2 (git dc775d7) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_background` | 0.3.2 (git dc775d7) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_background` | 0.3.1 (git f13dcc2) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_background` | 0.3.1 (git f13dcc2) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -597,6 +600,7 @@ which build paths.
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -629,6 +633,7 @@ which build paths.
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -747,6 +752,7 @@ which build paths.
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -867,6 +873,7 @@ which build paths.
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -992,6 +999,7 @@ which build paths.
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_location` | 0.3.0 (git 4310766) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -1117,6 +1125,7 @@ which build paths.
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -1203,6 +1212,7 @@ which build paths.
 | `mob_midi` | 0.2.0 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android`, `deploy:android_physical` |
 | `mob_midi` | 0.2.0 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_midi` | 0.2.0 | 0.9.16 | 0.7.18 | `deploy:ios_device` |
+| `mob_mishka` | 0.2.1 (git 56624b1) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_mishka` | 0.2.0 (git cfb00c5) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_mishka` | 0.2.0 (git cfb00c5) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_mishka` | 0.2.0 (git cfb00c5) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
@@ -1335,6 +1345,7 @@ which build paths.
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -1440,6 +1451,7 @@ which build paths.
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_notify` | 0.3.1 (git 25df449) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -1591,6 +1603,7 @@ which build paths.
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -1653,6 +1666,7 @@ which build paths.
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -1834,6 +1848,7 @@ which build paths.
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.40 (git dd68435) | 0.7.39 (git 20c3192) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
@@ -1870,6 +1885,7 @@ which build paths.
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.41 (git 39c74e9) | 0.7.39 (git 2f79258) | `deploy:ios_device` |
+| `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -1972,6 +1988,7 @@ which build paths.
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -2159,6 +2176,7 @@ which build paths.
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_sms` | 0.2.4 (git 3af4615) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -2264,6 +2282,7 @@ which build paths.
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -2289,6 +2308,7 @@ which build paths.
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -2394,6 +2414,7 @@ which build paths.
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -2499,6 +2520,7 @@ which build paths.
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -2686,6 +2708,7 @@ which build paths.
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_wake` | 0.1.2 (git 17813bd) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
@@ -2710,6 +2733,7 @@ which build paths.
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.41 (git 4b69f67) | 0.7.40 (git 51af899) | `static` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.41 (git 4b69f67) | 0.7.40 (git 3f7a3a2) | `static` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.41 (git 39c74e9) | 0.7.40 (git 5bb0cd3) | `static` |
+| `mob_whisper` | 0.1.2 (git f29f330) | 0.9.41 (git 1054ee6) | 0.7.41 (git f97422d) | `static` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.41 (git 1054ee6) | 0.7.40 (git 51af899) | `static` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.40 (git a845dd6) | 0.7.39 (git 7a6fec3) | `static`, `release:ios` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.40 (git a845dd6) | 0.7.39 (git 2f79258) | `static` |
