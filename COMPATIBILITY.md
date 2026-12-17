@@ -69,6 +69,17 @@ Plugins: mob_ash 0.1.3, mob_audio_capture 0.2.0, mob_background 0.2.0, mob_biome
 The 10 newest tuples that ran `default` or `all` but are not
 verified: the newest outcome of each set on each path (`·` never ran).
 
+### mob 0.9.43 (git 6a0c05d) · mob_dev 0.7.43 (git 016fc07) · mob_new 0.6.30 (git 32eb545)
+
+Row master; newest result 2026-12-17T16:15:27Z.
+
+| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
+| --- | --- | --- | --- | --- | --- | --- |
+| `default` | ✓ pass | · | · | · | · | · |
+| `all` | ✓ pass | · | · | · | · | · |
+
+Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.2 (git dc775d7), mob_biometric 0.2.0 (git 4b790fa), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.0 (git 8ae061e), mob_deliver 0.4.1 (git d1c6fc1), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.1 (git b4fa0fc), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.1 (git 2ed63d5), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.2 (git 17813bd), mob_whisper 0.1.2 (git f29f330).
+
 ### mob 0.9.43 (git 1d0df18) · mob_dev 0.7.43 (git 016fc07) · mob_new 0.6.30 (git 32eb545)
 
 Row master; newest result 2026-12-17T15:35:34Z.
@@ -168,17 +179,6 @@ Row master; newest result 2026-12-17T00:02:59Z.
 
 Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.2 (git dc775d7), mob_biometric 0.2.0 (git 4b790fa), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.0 (git 8ae061e), mob_deliver 0.4.1 (git d1c6fc1), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.1 (git b4fa0fc), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.1 (git 2ed63d5), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.2 (git 17813bd), mob_whisper 0.1.2 (git f29f330).
 
-### mob 0.9.42 (git f66dc5d) · mob_dev 0.7.41 (git f97422d) · mob_new 0.6.29 (git e116e65)
-
-Row master; newest result 2026-12-16T04:31:37Z.
-
-| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
-| --- | --- | --- | --- | --- | --- | --- |
-| `default` | ✓ pass | ! error | ! error | ! error | ! error | ! error |
-| `all` | ✓ pass | ! error | ! error | ! error | ! error | ! error |
-
-Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.2 (git dc775d7), mob_biometric 0.2.0 (git 4b790fa), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.0 (git 8ae061e), mob_deliver 0.4.1 (git d1c6fc1), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.1 (git 56624b1), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.1 (git 2ed63d5), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.2 (git 17813bd), mob_whisper 0.1.2 (git f29f330).
-
 ## Plugins
 
 Which plugin versions have passed (a `singleton:<plugin>`, `default` or
@@ -268,6 +268,7 @@ which build paths.
 | `mob_ash` | 0.1.3 (git 7af64eb) | 0.9.16 (git 9d1b7ad) | 0.7.19 (git 85cb423) | `static` |
 | `mob_ash` | 0.1.3 (git 7af64eb) | 0.9.16 (git 1843423) | 0.7.19 (git 85cb423) | `static` |
 | `mob_ash` | 0.1.3 (git 7af64eb) | 0.9.15 (git 19ca6e1) | 0.7.17 (git 4e63c0d) | `deploy:android`, `release:android` |
+| `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_ash` | 0.1.3 (git 6b8532d) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -302,6 +303,7 @@ which build paths.
 | `mob_ash` | 0.1.3 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android` |
 | `mob_ash` | 0.1.3 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_ash` | 0.1.3 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_audio_capture` | 0.2.0 (git 6d519bc) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -417,6 +419,7 @@ which build paths.
 | `mob_audio_capture` | 0.2.0 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android` |
 | `mob_audio_capture` | 0.2.0 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_audio_capture` | 0.2.0 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_background` | 0.3.2 (git dc775d7) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_background` | 0.3.2 (git dc775d7) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_background` | 0.3.2 (git dc775d7) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_background` | 0.3.2 (git dc775d7) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -617,6 +620,7 @@ which build paths.
 | `mob_biometric` | 0.2.0 (git b616090) | 0.9.16 (git 1843423) | 0.7.19 (git 85cb423) | `static` |
 | `mob_biometric` | 0.2.0 (git b616090) | 0.9.16 (git 1843423) | 0.7.18 (git 2491846) | `static` |
 | `mob_biometric` | 0.2.0 (git b616090) | 0.9.15 (git 19ca6e1) | 0.7.17 (git 4e63c0d) | `static`, `deploy:android`, `release:android`, `deploy:ios_sim` |
+| `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_biometric` | 0.2.0 (git 4b790fa) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -657,6 +661,7 @@ which build paths.
 | `mob_biometric` | 0.2.0 | 0.9.16 | 0.7.17 | `release:android` |
 | `mob_biometric` | 0.2.0 | 0.9.15 | 0.7.17 | `static`, `deploy:ios_sim` |
 | `mob_biometric` | 0.1.5 | 0.9.15 | 0.7.17 | `deploy:android`, `release:android`, `deploy:ios_sim`, `release:ios` |
+| `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_bluetooth` | 0.5.0 (git b4346ea) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -783,6 +788,7 @@ which build paths.
 | `mob_camera` | 0.2.0 (git b19f2c6) | 0.9.36 (git 66df215) | 0.7.34 (git de0c8f9) | `static`, `deploy:ios_device`, `release:ios` |
 | `mob_camera` | 0.2.0 (git b19f2c6) | 0.9.35 (git ec1e483) | 0.7.33 (git fed47b5) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_camera` | 0.2.0 (git b19f2c6) | 0.9.35 (git 862e256) | 0.7.33 (git 8a18250) | `static`, `deploy:ios_device`, `release:ios` |
+| `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_camera` | 0.2.0 (git 8ae061e) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -911,6 +917,7 @@ which build paths.
 | `mob_camera` | 0.1.13 | 0.9.16 | 0.7.17 | `release:android` |
 | `mob_camera` | 0.1.13 | 0.9.15 | 0.7.17 | `static`, `deploy:ios_sim` |
 | `mob_camera` | 0.1.12 | 0.9.15 | 0.7.17 | `deploy:android`, `release:android`, `deploy:ios_sim`, `release:ios` |
+| `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_deliver` | 0.4.1 (git d1c6fc1) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1044,6 +1051,7 @@ which build paths.
 | `mob_location` | 0.3.0 (git 6a40b03) | 0.9.33 (git 092accc) | 0.7.32 (git 77e329f) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_location` | 0.3.0 (git 6a40b03) | 0.9.32 (git 914da69) | 0.7.31 (git 05a9a85) | `deploy:ios_device`, `release:ios` |
 | `mob_location` | 0.3.0 (git 6a40b03) | 0.9.32 (git 463988b) | 0.7.31 (git 172aeb7) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
+| `mob_location` | 0.3.0 (git 4310766) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_location` | 0.3.0 (git 4310766) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1177,6 +1185,7 @@ which build paths.
 | `mob_midi` | 0.4.0 (git 3c643cd) | 0.9.32 (git dfc12dc) | 0.7.31 (git 0f67685) | `static`, `deploy:ios_device`, `release:ios` |
 | `mob_midi` | 0.4.0 (git 3c643cd) | 0.9.32 (git 463988b) | 0.7.31 (git 96acaa0) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_midi` | 0.4.0 (git 3c643cd) | 0.9.32 (git 463988b) | 0.7.31 (git 172aeb7) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
+| `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_midi` | 0.4.0 (git 0fe2e5d) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1275,6 +1284,7 @@ which build paths.
 | `mob_midi` | 0.2.0 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android`, `deploy:android_physical` |
 | `mob_midi` | 0.2.0 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_midi` | 0.2.0 | 0.9.16 | 0.7.18 | `deploy:ios_device` |
+| `mob_mishka` | 0.2.1 (git b4fa0fc) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_mishka` | 0.2.1 (git b4fa0fc) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_mishka` | 0.2.1 (git b4fa0fc) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_mishka` | 0.2.1 (git b4fa0fc) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1411,6 +1421,7 @@ which build paths.
 | `mob_mishka` | 0.1.4 | 0.9.16 | 0.7.17 | `release:android` |
 | `mob_mishka` | 0.1.4 | 0.9.15 | 0.7.17 | `static`, `deploy:ios_sim` |
 | `mob_mishka` | 0.1.3 | 0.9.15 | 0.7.17 | `deploy:android`, `release:android`, `deploy:ios_sim`, `release:ios` |
+| `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_nfc` | 0.1.5 (git 7879a24) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1524,6 +1535,7 @@ which build paths.
 | `mob_nfc` | 0.1.5 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_nfc` | 0.1.5 | 0.9.16 | 0.7.18 | `deploy:ios_device` |
 | `mob_nfc` | 0.1.5 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_notify` | 0.3.1 (git 25df449) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_notify` | 0.3.1 (git 25df449) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1683,6 +1695,7 @@ which build paths.
 | `mob_photos` | 0.3.0 (git 818c6b6) | 0.9.24 (git 6526769) | 0.7.29 (git df19013) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_photos` | 0.3.0 (git 818c6b6) | 0.9.24 (git 6526769) | 0.7.29 (git 6e245cb) | `static` |
 | `mob_photos` | 0.3.0 (git 818c6b6) | 0.9.24 (git 6526769) | 0.7.29 (git 03b949e) | `static` |
+| `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_photos` | 0.3.0 (git 58aa77d) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1753,6 +1766,7 @@ which build paths.
 | `mob_photos` | 0.2.1 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_photos` | 0.2.1 | 0.9.16 | 0.7.18 | `deploy:ios_device` |
 | `mob_photos` | 0.2.1 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_scanner` | 0.1.8 (git 9b0ed09) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1942,6 +1956,7 @@ which build paths.
 | `mob_scene3d` | 0.2.1 (git af30008) | 0.9.17 (git 5d85492) | 0.7.24 (git 9b04372) | `static`, `deploy:android`, `release:android`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_scene3d` | 0.2.1 (git af30008) | 0.9.17 (git 5d85492) | 0.7.23 (git ccdecea) | `static`, `deploy:ios_sim`, `deploy:ios_device`, `release:ios` |
 | `mob_scene3d` | 0.2.1 (git af30008) | 0.9.17 (git 5d85492) | 0.7.23 (git 6efa92b) | `static` |
+| `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_scene3d` | 0.2.1 (git 2ed63d5) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -1985,6 +2000,7 @@ which build paths.
 | `mob_scene3d` | 0.1.4 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android` |
 | `mob_scene3d` | 0.1.4 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_scene3d` | 0.1.4 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_screencast` | 0.1.3 (git d63aefc) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2096,6 +2112,7 @@ which build paths.
 | `mob_screencast` | 0.1.3 | 0.9.16 | 0.7.19 | `deploy:android`, `release:android` |
 | `mob_screencast` | 0.1.3 | 0.9.16 | 0.7.17 | `release:android` |
 | `mob_screencast` | 0.1.3 | 0.9.15 | 0.7.17 | `deploy:android`, `release:android` |
+| `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_sensors` | 0.2.0 (git e4007bc) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2291,6 +2308,7 @@ which build paths.
 | `mob_sms` | 0.2.4 (git 97a6fe1) | 0.9.16 (git 9d1b7ad) | 0.7.19 (git 85cb423) | `static` |
 | `mob_sms` | 0.2.4 (git 97a6fe1) | 0.9.16 (git 1843423) | 0.7.19 (git 85cb423) | `static` |
 | `mob_sms` | 0.2.4 (git 97a6fe1) | 0.9.15 (git 19ca6e1) | 0.7.17 (git 4e63c0d) | `static`, `deploy:android`, `release:android`, `deploy:ios_sim` |
+| `mob_sms` | 0.2.4 (git 3af4615) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_sms` | 0.2.4 (git 3af4615) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2404,6 +2422,7 @@ which build paths.
 | `mob_speech` | 0.1.1 (git baa9756) | 0.9.16 (git 9d1b7ad) | 0.7.19 (git 85cb423) | `static` |
 | `mob_speech` | 0.1.1 (git baa9756) | 0.9.16 (git 1843423) | 0.7.19 (git 85cb423) | `static` |
 | `mob_speech` | 0.1.1 (git baa9756) | 0.9.15 (git 19ca6e1) | 0.7.17 (git 4e63c0d) | `static`, `deploy:android`, `release:android`, `deploy:ios_sim` |
+| `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_speech` | 0.1.1 (git a7d5dd1) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2437,6 +2456,7 @@ which build paths.
 | `mob_speech` | 0.1.1 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_speech` | 0.1.1 | 0.9.16 | 0.7.18 | `deploy:ios_device` |
 | `mob_speech` | 0.1.1 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_touch` | 0.1.2 (git 4ec74d2) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2550,6 +2570,7 @@ which build paths.
 | `mob_touch` | 0.1.2 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android` |
 | `mob_touch` | 0.1.2 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_touch` | 0.1.2 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_video` | 0.1.3 (git d9fb8ab) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2663,6 +2684,7 @@ which build paths.
 | `mob_video` | 0.1.2 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android` |
 | `mob_video` | 0.1.2 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_video` | 0.1.2 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_vision` | 0.2.0 (git 6d361ee) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2858,6 +2880,7 @@ which build paths.
 | `mob_wake` | 0.1.2 (git 363a194) | 0.9.16 (git 9d1b7ad) | 0.7.19 (git 85cb423) | `static` |
 | `mob_wake` | 0.1.2 (git 363a194) | 0.9.16 (git 1843423) | 0.7.19 (git 85cb423) | `static` |
 | `mob_wake` | 0.1.2 (git 363a194) | 0.9.15 (git 19ca6e1) | 0.7.17 (git 4e63c0d) | `deploy:android`, `release:android` |
+| `mob_wake` | 0.1.2 (git 17813bd) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_wake` | 0.1.2 (git 17813bd) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
@@ -2890,6 +2913,7 @@ which build paths.
 | `mob_wake` | 0.1.2 | 0.9.17 | 0.7.20 | `deploy:android`, `release:android` |
 | `mob_wake` | 0.1.2 | 0.9.16 | 0.7.19 | `static`, `deploy:android`, `release:android` |
 | `mob_wake` | 0.1.2 | 0.9.16 | 0.7.17 | `release:android` |
+| `mob_whisper` | 0.1.2 (git f29f330) | 0.9.43 (git 6a0c05d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.43 (git 3673b4d) | 0.7.43 (git 016fc07) | `static` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.43 (git 1d0df18) | 0.7.43 (git 016fc07) | `static` |
 | `mob_whisper` | 0.1.2 (git f29f330) | 0.9.42 (git f66dc5d) | 0.7.42 (git 8cf223b) | `static` |
