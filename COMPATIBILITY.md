@@ -71,7 +71,7 @@ verified: the newest outcome of each set on each path (`·` never ran).
 
 ### mob 0.9.45 (git 44e2a78) · mob_dev 0.7.44 (git 3300c66) · mob_new 0.6.32 (git 9fc94cb)
 
-Row master; newest result 2026-12-20T04:30:40Z.
+Row master; newest result 2026-12-21T04:04:40Z.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob
 
 ### mob 0.9.45 · mob_dev 0.7.44 · mob_new 0.6.32
 
-Row hex; newest result 2026-12-20T04:13:43Z.
+Row hex; newest result 2026-12-21T04:03:53Z.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
