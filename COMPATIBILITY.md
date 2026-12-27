@@ -71,7 +71,7 @@ verified: the newest outcome of each set on each path (`·` never ran).
 
 ### mob 0.9.47 (git 61979d6) · mob_dev 0.7.45 (git 1bd6848) · mob_new 0.6.34 (git fbc5ea5)
 
-Row master; newest result 2026-12-27T05:25:54Z.
+Row master; newest result 2026-12-27T06:17:45Z.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
