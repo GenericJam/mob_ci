@@ -71,7 +71,7 @@ verified: the newest outcome of each set on each path (`·` never ran).
 
 ### mob 0.9.48 · mob_dev 0.7.45 · mob_new 0.6.35
 
-Row hex; newest result 2026-12-29T04:28:20Z.
+Row hex; newest result 2026-12-29T04:46:08Z.
 
 | set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
 | --- | --- | --- | --- | --- | --- | --- |
