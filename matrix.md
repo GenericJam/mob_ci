@@ -2,7 +2,7 @@
 
 ## Lane health
 
-- **Android lane (redroid farm, NUC)**: down since 2026-12-29 04:00Z, ran none of its 39 cells in the master nightly (job 355)
+- **Android lane (redroid farm, NUC)**: up
 - **iOS lane (Mac mini)**: down since 2026-12-05 03:58Z, `error:ssh` on deploy:ios_sim, deploy:ios_device, release:ios
 
 The latest result of every cell mob_ci has run, per version row: one
