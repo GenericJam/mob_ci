@@ -69,6 +69,17 @@ Plugins: mob_ash 0.1.3, mob_audio_capture 0.2.0, mob_background 0.2.0, mob_biome
 The 10 newest tuples that ran `default` or `all` but are not
 verified: the newest outcome of each set on each path (`·` never ran).
 
+### mob 0.10.1 (git adba637) · mob_dev 0.8.1 (git 6ac2bf5) · mob_new 0.7.1 (git 679e181)
+
+Row master; newest result 2027-01-01T05:07:05Z.
+
+| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
+| --- | --- | --- | --- | --- | --- | --- |
+| `default` | ✓ pass | ! error | ! error | ! error | ! error | ! error |
+| `all` | ✓ pass | ! error | ! error | ! error | ! error | ! error |
+
+Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.2 (git dc775d7), mob_biometric 0.2.1 (git 53eba27), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.1 (git 2b1faf4), mob_deliver 0.4.2 (git b7f4565), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.1 (git 86692c3), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.2 (git c6ddfdb), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.3 (git 83698be), mob_whisper 0.1.2 (git f29f330).
+
 ### mob 0.10.1 · mob_dev 0.8.1 · mob_new 0.7.1
 
 Row hex; newest result 2027-01-01T04:56:59Z.
@@ -79,17 +90,6 @@ Row hex; newest result 2027-01-01T04:56:59Z.
 | `all` | · | ! error | ! error | ! error | ! error | ! error |
 
 Plugins: mob_ash 0.1.3, mob_audio_capture 0.2.0, mob_background 0.3.2, mob_biometric 0.2.1, mob_bluetooth 0.5.0, mob_camera 0.2.1, mob_deliver 0.4.2, mob_location 0.3.0, mob_midi 0.4.0, mob_mishka 0.2.1, mob_nfc 0.1.5, mob_notify 0.3.1, mob_photos 0.3.0, mob_scanner 0.1.8, mob_scene3d 0.2.2, mob_screencast 0.1.3, mob_sensors 0.2.0, mob_sms 0.2.4, mob_speech 0.1.1, mob_touch 0.1.2, mob_video 0.1.3, mob_vision 0.2.0, mob_wake 0.1.3, mob_whisper 0.1.2.
-
-### mob 0.10.1 (git adba637) · mob_dev 0.8.1 (git 6ac2bf5) · mob_new 0.7.1 (git 679e181)
-
-Row master; newest result 2027-01-01T04:13:09Z.
-
-| set | static | deploy:android | release:android | deploy:ios_sim | deploy:ios_device | release:ios |
-| --- | --- | --- | --- | --- | --- | --- |
-| `default` | ✓ pass | ! error | ! error | ! error | ! error | ! error |
-| `all` | ✓ pass | ! error | ! error | ! error | ! error | ! error |
-
-Plugins: mob_ash 0.1.3 (git 6b8532d), mob_audio_capture 0.2.0 (git 6d519bc), mob_background 0.3.2 (git dc775d7), mob_biometric 0.2.1 (git 53eba27), mob_bluetooth 0.5.0 (git b4346ea), mob_camera 0.2.1 (git 2b1faf4), mob_deliver 0.4.2 (git b7f4565), mob_location 0.3.0 (git 4310766), mob_midi 0.4.0 (git 0fe2e5d), mob_mishka 0.2.1 (git 86692c3), mob_nfc 0.1.5 (git 7879a24), mob_notify 0.3.1 (git 25df449), mob_photos 0.3.0 (git 58aa77d), mob_scanner 0.1.8 (git 9b0ed09), mob_scene3d 0.2.2 (git c6ddfdb), mob_screencast 0.1.3 (git d63aefc), mob_sensors 0.2.0 (git e4007bc), mob_sms 0.2.4 (git 3af4615), mob_speech 0.1.1 (git a7d5dd1), mob_touch 0.1.2 (git 4ec74d2), mob_video 0.1.3 (git d9fb8ab), mob_vision 0.2.0 (git 6d361ee), mob_wake 0.1.3 (git 83698be), mob_whisper 0.1.2 (git f29f330).
 
 ### mob 0.10.1 (git 893c342) · mob_dev 0.8.1 (git 6ac2bf5) · mob_new 0.7.1 (git 679e181)
 
